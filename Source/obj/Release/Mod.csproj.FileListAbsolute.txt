@@ -1,0 +1,8 @@
+G:\SteamLibrary\steamapps\common\RimWorld\Mods\Lilly-AncientStockpile-Diagnostics\Assemblies\Lilly.AncientStockpileDiagnostics.dll
+G:\SteamLibrary\steamapps\common\RimWorld\Mods\Lilly-AncientStockpile-Diagnostics\Source\obj\Release\Mod.csproj.AssemblyReference.cache
+G:\SteamLibrary\steamapps\common\RimWorld\Mods\Lilly-AncientStockpile-Diagnostics\Source\obj\Release\Mod.GeneratedMSBuildEditorConfig.editorconfig
+G:\SteamLibrary\steamapps\common\RimWorld\Mods\Lilly-AncientStockpile-Diagnostics\Source\obj\Release\Mod.csproj.CoreCompileInputs.cache
+G:\SteamLibrary\steamapps\common\RimWorld\Mods\Lilly-AncientStockpile-Diagnostics\Source\obj\Release\Lilly.AncientStockpileDiagnostics.dll
+G:\SteamLibrary\steamapps\common\RimWorld\Mods\Lilly-AncientStockpile-Diagnostics\Source\obj\Release\refint\Lilly.AncientStockpileDiagnostics.dll
+G:\SteamLibrary\steamapps\common\RimWorld\Mods\Lilly-AncientStockpile-Diagnostics\Source\obj\Release\ref\Lilly.AncientStockpileDiagnostics.dll
+G:\SteamLibrary\steamapps\common\RimWorld\Mods\Lilly-AncientStockpile-Diagnostics\Source\obj\Release\Mod.csproj.Up2Date

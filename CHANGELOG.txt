@@ -1,0 +1,5 @@
+1.0.0
+- 최초 공개 진단 버전.
+- RoomGenUtility.CanPlace에서 예외가 발생한 경우 ThingDef, PlaceWorkers, 셀, 회전, 맵 정보를 기록.
+- LayoutRoom을 사용하는 SpawnWallAttatchments 오버로드에서 예외가 전파되면 상위 ThingDef 및 방 영역 정보를 기록.
+- 원래 예외를 그대로 반환하며 배치 판정이나 게임 동작은 변경하지 않음.
