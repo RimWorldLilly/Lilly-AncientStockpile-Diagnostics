@@ -1,3 +1,7 @@
+v1.0.2
+- [문서] About.xml 설명을 CanPlace 및 SpawnWallAttatchments 예외 시 기록되는 ThingDef·PlaceWorker·맵·방 정보와 진단 전용 제한에 맞춰 한국어/영어로 상세화
+- [문서] About.xml 저장소 URL을 올바른 프로젝트 주소로 수정
+
 1.0.0
 - 최초 공개 진단 버전.
 - RoomGenUtility.CanPlace에서 예외가 발생한 경우 ThingDef, PlaceWorkers, 셀, 회전, 맵 정보를 기록.

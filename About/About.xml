@@ -3,21 +3,44 @@
   <name>Lilly Ancient Stockpile Diagnostics</name>
   <packageId>Lilly.AncientStockpileDiagnostics</packageId>
   <author>Lilly</author>
-  <url>https://github.com/RimWorldLilly/RimWorldModBase</url>
-  <supportedVersions>
-    <li>1.7</li>
-  </supportedVersions>
+  <url>https://github.com/RimWorldLilly/Lilly-AncientStockpile-Diagnostics</url>
+  <supportedVersions><li>1.7</li></supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>brrainz.harmony</packageId>
-      <displayName>Harmony</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
-      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
-    </li>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl><downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl></li>
   </modDependencies>
-  <loadAfter>
-    <li>brrainz.harmony</li>
-  </loadAfter>
-  <description>고대 보급품 포켓맵의 방 내부 벽 부착물 배치 오류를 추적합니다. CanPlace 예외와 관련 ThingDef 정보를 Player.log에 기록합니다.</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.0</modVersion>
+  <loadAfter><li>brrainz.harmony</li></loadAfter>
+  <description>RimWorld 1.7의 Odyssey 고대 보급품 포켓맵 생성 과정에서 발생하는 벽 부착물 배치 오류를 조사하기 위한 임시 진단 모드입니다. 오류를 수정하거나 배치 판정을 우회하지 않고, 예외가 발생한 순간의 Def·맵·셀·방 정보를 Player.log에 자세히 기록합니다.
+
+[기록 항목]
+• RoomGenUtility.CanPlace 예외: 대상 ThingDef의 defName, label, 출처 모드 이름과 PackageId, thingClass, category, passability, PlaceWorkers 개수 및 클래스 이름을 기록합니다.
+• 배치 문맥: 배치 셀 좌표, 회전, 맵 고유 ID, 월드 타일, 맵 크기를 함께 기록합니다.
+• RoomGenUtility.SpawnWallAttatchments 예외: 해당 호출의 ThingDef 정보와 맵, LayoutRoom의 방 영역 좌표를 기록합니다.
+• 예외 정보: 원래 발생한 예외와 스택 트레이스를 함께 남깁니다. ThingDef 정보 수집 자체에서 예외가 나면 그 사실도 별도로 기록합니다.
+
+[사용 방법]
+1. Harmony보다 나중에 이 모드를 활성화합니다.
+2. 오류가 발생하는 고대 보급품 포켓맵 진입 과정을 재현합니다.
+3. Player.log에서 [Lilly Ancient Stockpile Diagnostics]를 검색합니다.
+4. 해당 로그와 예외 스택 트레이스를 확인해 문제의 ThingDef 및 PlaceWorker를 좁힙니다.
+
+[중요한 제한]
+• 진단 전용 모드이며 문제 자체를 해결하지 않습니다.
+• Harmony Finalizer에서 원래 예외를 그대로 반환하므로 게임의 원래 오류 흐름과 배치 판정 결과는 바뀌지 않습니다.
+• 진단 로그를 수집한 후에는 비활성화하거나 제거해도 됩니다.
+
+English
+A temporary RimWorld 1.7 diagnostic mod for investigating wall-attachment placement exceptions during Odyssey Ancient Stockpile pocket-map generation.
+
+It does not fix the error, bypass placement checks, or change game behavior. Instead, it records contextual information in Player.log when the targeted methods throw.
+
+[Diagnostics]
+• For RoomGenUtility.CanPlace exceptions, logs the ThingDef defName and label, source mod name and PackageId, thingClass, category, passability, and PlaceWorkers count/type names.
+• Records the placement cell, rotation, map unique ID, world tile, and map size.
+• For exceptions propagating from RoomGenUtility.SpawnWallAttatchments overloads that take a LayoutRoom, records the ThingDef, map, and room rectangle coordinates.
+• Preserves the original exception and stack trace. Errors encountered while gathering diagnostic details are also written to the log.
+
+Enable the mod after Harmony, reproduce the pocket-map issue, and search Player.log for [Lilly Ancient Stockpile Diagnostics]. This is a diagnostic-only patch; its Harmony finalizers return the original exceptions unchanged. Disable or remove it after collecting the logs. Harmony is required.
+
+More details &amp; source code: https://github.com/RimWorldLilly/Lilly-AncientStockpile-Diagnostics#readme</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.2</modVersion>
 </ModMetaData>
