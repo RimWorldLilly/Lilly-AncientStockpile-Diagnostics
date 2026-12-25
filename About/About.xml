@@ -42,6 +42,16 @@ It does not fix the error, bypass placement checks, or change game behavior. Ins
 
 Enable the mod after Harmony, reproduce the pocket-map issue, and search Player.log for [Lilly Ancient Stockpile Diagnostics]. This is a diagnostic-only patch; its Harmony finalizers return the original exceptions unchanged. Disable or remove it after collecting the logs. Harmony is required.
 
+[저작권 및 라이선스]
+저작권자: Copyright (C) 2026 Lilly
+라이선스: GNU General Public License v3.0 only (GPL-3.0-only)
+라이선스 전문: https://github.com/RimWorldLilly/Lilly-AncientStockpile-Diagnostics/blob/main/LICENSE
+
+[Copyright &amp; License]
+Copyright holder: Copyright (C) 2026 Lilly
+License: GNU General Public License v3.0 only (GPL-3.0-only)
+Full license text: https://github.com/RimWorldLilly/Lilly-AncientStockpile-Diagnostics/blob/main/LICENSE
+
 More details &amp; source code: https://github.com/RimWorldLilly/Lilly-AncientStockpile-Diagnostics#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.4</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.5</modVersion>
 </ModMetaData>
